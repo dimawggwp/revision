@@ -1,0 +1,604 @@
+/* Plan entry points */
+.tools .upgrade {
+  padding: 0 15px;
+  border: 1.5px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 99px;
+  gap: 7px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+.tools .upgrade svg,
+.planNav svg {
+  color: var(--red);
+}
+.tools .upgrade b {
+  display: none;
+}
+.tools .upgrade:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.tools .upgrade:hover svg {
+  transform: rotate(45deg);
+}
+.tools .upgrade svg {
+  transition: transform 0.3s;
+}
+.tools .account,
+nav button,
+.logo {
+  white-space: nowrap;
+}
+nav {
+  gap: clamp(15px, 2vw, 34px);
+}
+.mast .tools {
+  gap: clamp(12px, 1.28vw, 24px);
+}
+.adminNav {
+  justify-content: space-between;
+}
+.planNav {
+  color: var(--focus);
+}
+.linkBtn {
+  min-height: 40px;
+  font-weight: 600;
+  color: var(--focus);
+  gap: 7px;
+  font-size: 15px;
+}
+.linkBtn:hover,
+.discussStep:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.sheet button.linkBtn:hover {
+  color: var(--focus);
+}
+/* Materials */
+.upload .chapter h1 {
+  font-size: clamp(36px, 5.4vw, 85px);
+  margin-block: 10px 14px;
+}
+.upload .chapter .face {
+  width: clamp(78px, 9vw, 130px);
+}
+.upload .banner {
+  padding-bottom: 16px;
+}
+.upload .sheet {
+  width: min(var(--wrap), 860px);
+  margin: 24px auto 54px;
+}
+.fileQuota,
+.optionLine,
+.createLine,
+.adminHeading,
+.proActions,
+.searchLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.fileQuota {
+  padding: 0 0 10px;
+}
+.fileQuota strong {
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+.fileQuota strong span {
+  color: var(--red);
+}
+.upload .sheet .drop {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 25px;
+  margin: 0;
+  text-align: left;
+}
+.upload .drop svg {
+  margin: 0;
+}
+.upload .drop strong {
+  font-size: clamp(18px, 1.6vw, 24px);
+  letter-spacing: -0.035em;
+}
+.upload .drop small,
+.upload .doc small,
+.optionLine small {
+  display: block;
+  font-weight: 450;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 4px 0 0;
+}
+.upload .drop .soft {
+  min-height: 48px;
+  background: var(--paper);
+  padding: 12px 22px;
+}
+.upload .drop .soft:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.upload .doc {
+  gap: 10px;
+  padding: 14px 0;
+}
+.upload .doc label {
+  flex: 1;
+  gap: 15px;
+  margin: 0;
+  min-width: 0;
+  line-height: 1.45;
+}
+.upload .doc label > span {
+  min-width: 0;
+  font-weight: 600;
+}
+.upload .doc input {
+  margin: 0;
+  cursor: pointer;
+}
+.upload .doc .expires {
+  display: inline;
+  color: var(--muted);
+  font: inherit;
+  margin: 0;
+}
+.upload .doc button {
+  font:
+    400 26px/1 M,
+    sans-serif;
+  justify-content: center;
+  align-items: center;
+  min-width: 42px;
+  min-height: 42px;
+  padding: 0;
+  border-radius: 50%;
+}
+.upload .doc button:hover {
+  background: #f5ded3;
+  color: var(--focus);
+}
+.upload .ttl {
+  font-size: 14px;
+  gap: 8px;
+  margin: 15px 0 28px;
+  color: var(--focus);
+}
+.upload .ttl span {
+  color: var(--muted);
+}
+.sessionOptions {
+  border-block: 1px solid var(--ink);
+  padding: 18px 0 20px;
+}
+.optionLine {
+  margin-bottom: 18px;
+}
+.optionLine small {
+  margin: 0 0 4px;
+}
+.optionLine strong {
+  font-size: 19px;
+  letter-spacing: -0.025em;
+}
+.modeSwitch,
+.durations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 2px;
+  padding: 4px;
+  background: #eee6d8;
+  border-radius: 32px;
+}
+.modeSwitch button,
+.durations button {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 26px;
+  font-size: 15px;
+  line-height: 1.18;
+}
+.modeSwitch button[aria-pressed="true"],
+.durations button[aria-pressed="true"] {
+  color: var(--paper);
+  background: var(--ink);
+}
+.sheet .modeSwitch button[aria-pressed="true"]:hover {
+  color: var(--paper);
+}
+.modeSwitch button[aria-pressed="false"]:hover,
+.durations button[aria-pressed="false"]:hover {
+  color: var(--focus);
+  background: #fff9eea6;
+}
+.sessionOptions .modeCaption {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 14px 0 0;
+}
+.createLine {
+  padding-top: 20px;
+}
+.createLine small {
+  font-size: 15px;
+}
+.createLine .action {
+  margin: 0;
+  min-height: 52px;
+  white-space: nowrap;
+}
+.createLine .action:disabled {
+  cursor: default;
+  pointer-events: none;
+}
+dialog .row:first-child {
+  display: grid;
+  grid-template-columns: 1fr 40px;
+  align-items: center;
+  gap: 10px;
+}
+dialog .row:first-child h2 {
+  margin: 0;
+  letter-spacing: -0.04em;
+}
+dialog .row:first-child button[data-a="close"] {
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+}
+dialog .row:first-child button[data-a="close"]:hover {
+  color: var(--focus);
+}
+dialog.plans {
+  width: min(526px, 94vw);
+  padding: 24px 28px 28px;
+}
+dialog.plans .row:first-child h2 {
+  font-size: 23px;
+  line-height: 1.1;
+}
+.proHero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: var(--red);
+  padding: 20px 24px;
+  margin: 18px -28px;
+}
+.proHero h3 {
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 750;
+  letter-spacing: -0.06em;
+  margin: 0;
+  line-height: 1.05;
+}
+.proHero i {
+  color: var(--paper);
+  font-style: normal;
+}
+.proHero p {
+  margin: 8px 0 0;
+  font-size: 15px;
+  font-weight: 550;
+}
+.proHero img {
+  width: 19%;
+  transform: rotate(-12deg);
+}
+.benefits {
+  border-collapse: collapse;
+  font-size: 15px;
+  width: 100%;
+  text-align: left;
+  line-height: 1.3;
+}
+.benefits td,
+.benefits th {
+  font-weight: 450;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.benefits thead th {
+  font-weight: 650;
+  border-color: var(--ink);
+}
+.benefits tr > :not(:first-child) {
+  text-align: center;
+  width: 19%;
+}
+.benefits tr > :last-child {
+  color: var(--focus);
+  font-weight: 700;
+}
+.plans h3:not(.proHero h3) {
+  font-size: 18px;
+  letter-spacing: -0.03em;
+  margin: 21px 0 12px;
+}
+.durations {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.durations button {
+  padding: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.plans .planInfo,
+.plans .pendingPro p,
+.plans .planAlert {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 15px 0;
+  line-height: 1.45;
+}
+.plans .fullBtn {
+  width: 100%;
+  margin: 0;
+}
+.pendingPro {
+  border-left: 3px solid var(--red);
+  padding: 14px 16px;
+  background: #f4ecdc;
+  margin-top: 16px;
+}
+.plans .pendingPro p {
+  margin: 7px 0 0;
+}
+.proActions {
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+.proActions .action,
+.searchLine .action {
+  margin: 0;
+  min-height: 46px;
+  padding: 12px 20px;
+  white-space: nowrap;
+}
+.searchLine input,
+.searchLine select {
+  flex: 1;
+  min-width: 0;
+}
+.adminHeading h3:not(.proHero h3) {
+  margin: 0;
+}
+.adminHeading {
+  margin: 20px 0 8px;
+}
+.adminPlans .memberRow {
+  display: flex;
+  width: 100%;
+  border-top: 1px solid var(--rule);
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  padding: 15px 0;
+  gap: 12px;
+}
+.memberRow span {
+  min-width: 0;
+}
+.memberID {
+  display: grid;
+  gap: 4px;
+  border-block: 1px solid var(--ink);
+  padding: 15px 0;
+  margin-top: 12px;
+}
+.memberID strong {
+  color: var(--focus);
+}
+.memberRow small,
+.memberID small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-weight: 450;
+}
+.memberRow:hover {
+  color: var(--focus);
+}
+.events {
+  border-top: 1px solid var(--rule);
+  margin-top: 18px;
+  padding-top: 15px;
+  font-size: 14px;
+}
+.revoke {
+  margin-top: 14px;
+}
+@media (max-width: 1240px) {
+  .tools .upgrade span {
+    display: none;
+  }
+  .tools .upgrade b {
+    display: inline;
+  }
+  .mast .tools,
+  nav {
+    gap: 14px;
+  }
+  .mast {
+    gap: 12px;
+  }
+  .mast .tools > .account {
+    padding-inline: 16px;
+    gap: 7px;
+  }
+}
+@media (max-width: 1060px) {
+  nav {
+    display: none;
+  }
+  .burger {
+    display: inline-flex;
+  }
+}
+@media (max-width: 740px) {
+  .tools .upgrade,
+  .mast .tools > .account {
+    min-height: 38px;
+    padding: 8px 11px;
+    font-size: 14px;
+  }
+  .mast .tools,
+  .mast {
+    gap: 10px;
+  }
+  .upload .sheet {
+    margin-top: 14px;
+  }
+  .upload .sheet .drop {
+    gap: 11px;
+    padding: 17px 12px;
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .upload .drop small {
+    font-size: 12px;
+  }
+  .upload .drop strong,
+  .upload .drop svg {
+    display: none;
+  }
+  .upload .drop .soft {
+    grid-row: 1;
+    justify-self: center;
+    min-height: 43px;
+  }
+  .upload .ttl,
+  .upload .doc small,
+  .sessionOptions .modeCaption,
+  .optionLine small {
+    font-size: 13px;
+  }
+  .optionLine strong {
+    font-size: 16px;
+  }
+  .upload .doc label {
+    gap: 10px;
+    font-size: 15px;
+  }
+  .upload .ttl {
+    margin-bottom: 20px;
+  }
+  .modeSwitch button {
+    font-size: 14px;
+    padding: 7px 8px;
+  }
+  .fileQuota .linkBtn,
+  .fileQuota strong {
+    font-size: 14px;
+  }
+  .createLine {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+    padding-top: 16px;
+  }
+  .createLine .action {
+    width: 100%;
+  }
+  .plans .linkBtn {
+    font-size: 14px;
+  }
+}
+@media (max-width: 530px) {
+  .tools .lang {
+    display: none;
+  }
+  .tools .account svg {
+    display: none;
+  }
+  .mast .tools,
+  .mast {
+    gap: 8px;
+  }
+  .mast .tools > .account,
+  .tools .upgrade {
+    font-size: 13px;
+    padding-inline: 10px;
+    gap: 5px;
+  }
+  .upload .chapter .face {
+    width: 64px;
+  }
+  .upload .chapter h1 {
+    font-size: clamp(31px, 8.7vw, 43px);
+  }
+  dialog.plans {
+    padding: 16px 18px 22px;
+  }
+  .proHero {
+    margin: 14px -18px;
+    padding: 15px 18px;
+  }
+  .benefits {
+    font-size: 14px;
+  }
+  .durations button {
+    font-size: 13px;
+    padding-inline: 3px;
+    min-height: 40px;
+  }
+  .proActions .action {
+    flex: 1;
+  }
+  .searchLine {
+    gap: 9px;
+  }
+  .searchLine .action {
+    font-size: 14px;
+    padding-inline: 13px;
+  }
+  .optionLine,
+  .fileQuota {
+    gap: 8px;
+  }
+}
+@media (max-width: 365px) {
+  .logo {
+    font-size: 22px;
+    gap: 4px;
+  }
+  .logo img {
+    width: 24px;
+  }
+  .mast .tools > .account,
+  .tools .upgrade {
+    font-size: 12px;
+    padding-inline: 8px;
+  }
+  .tools .upgrade svg {
+    display: none;
+  }
+  .durations {
+    grid-template-columns: 1fr 1fr;
+    border-radius: 21px;
+  }
+}
+
+.upload .quotaHint {
+  max-width: 24ch;
+  justify-self: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--focus);
+}

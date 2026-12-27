@@ -1,0 +1,348 @@
+.course .banner {
+  padding: 0 0 13px;
+  border-width: 1px;
+}
+.course .banner .byline {
+  padding: 7px 0 0;
+}
+.course .banner .row {
+  margin: 0;
+  min-height: 31px;
+}
+.course .banner .row button,
+.course .banner .tag {
+  font-size: 14px;
+}
+.course .chapter > div {
+  display: flex;
+  gap: 10px 19px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.course .chapter h1 {
+  font-size: clamp(27px, 2.65vw, 43px);
+  line-height: 1.06;
+  margin: 4px 0 0;
+  letter-spacing: -0.05em;
+}
+.course .chapter small {
+  font-size: 15px;
+  max-width: 72%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.course .chapter strong {
+  order: 1;
+  font-size: 15px;
+}
+.course .workshop {
+  margin-top: 26px;
+  grid-template-columns: minmax(0, 1.67fr) minmax(345px, 1fr);
+  gap: 4.6%;
+}
+.course .sheet {
+  overflow-wrap: anywhere;
+}
+.reader h2,
+.course .sheet .exercise .prompt {
+  font-size: clamp(26px, 2.25vw, 38px);
+  letter-spacing: -0.045em;
+  line-height: 1.14;
+  margin: 20px 0 10px;
+  white-space: pre-wrap;
+}
+.course .sheet .exercise .prompt {
+  margin-bottom: 26px;
+}
+.reader > small,
+.answerCard small,
+#editor small {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.45;
+  display: block;
+}
+.studyNav,
+.partTabs,
+.replyTools,
+.countLine,
+.explain .row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.partTabs,
+.countLine {
+  min-height: 44px;
+  border-block: 2px solid;
+  padding: 8px 0;
+  font-weight: 650;
+  font-size: 15px;
+}
+.partTabs select {
+  width: auto;
+  max-width: 55%;
+  font-size: 15px;
+  padding: 5px 24px 5px 0;
+  text-overflow: ellipsis;
+  margin: 0;
+}
+.partTabs .skipPrint[hidden] {
+  display: none;
+}
+.skipPrint,
+.listenPart,
+.hintLink {
+  font-size: 14px;
+  color: var(--focus);
+  font-weight: 600;
+}
+.explain .step {
+  margin: 0;
+  padding: 24px 0 20px;
+  border-bottom: 1px solid var(--rule);
+}
+.explain .row {
+  margin: 0 0 12px;
+  flex-wrap: nowrap;
+  align-items: baseline;
+}
+.explain .row b {
+  font-size: clamp(19px, 1.56vw, 25px);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+.explain em {
+  font: 600 0.72em monospace;
+  color: var(--focus);
+  margin-right: 6px;
+}
+.listenPart {
+  flex-shrink: 0;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.prose,
+.review,
+.answerCard p,
+.keyAnswer {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  font-size: clamp(16px, 1.2vw, 19px);
+  margin: 10px 0;
+}
+.keyAnswer {
+  font-weight: 650;
+}
+.explain .discussStep {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--focus);
+}
+.studyNav,
+.replyTools {
+  margin: 22px 0;
+}
+.studyNav .action,
+.replyTools button {
+  margin: 0;
+}
+.studyNav .action {
+  margin-left: auto;
+}
+.original {
+  margin: 15px 0;
+  display: grid;
+  gap: 7px;
+  justify-items: start;
+}
+.original button {
+  max-width: 100%;
+  cursor: zoom-in;
+  background: white;
+  border: 1px solid var(--rule);
+  padding: 0;
+  min-height: 0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.original img {
+  max-width: 100%;
+  max-height: 380px;
+  display: block;
+  object-fit: contain;
+}
+.original figcaption {
+  font-size: 13px;
+  color: var(--muted);
+}
+dialog.zoomDialog {
+  width: min(95vw, 1160px);
+}
+.zoomed {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+}
+.course pre,
+.course #program {
+  max-width: 100%;
+  width: 100%;
+  background: #1b1918;
+  color: #fff9ec;
+  border: 0;
+  border-radius: 7px;
+  padding: 19px 21px;
+  font:
+    15px/1.6 ui-monospace,
+    monospace;
+  tab-size: 4;
+  white-space: pre;
+  overflow: auto;
+  letter-spacing: 0;
+  overflow-wrap: normal;
+}
+.course #program {
+  min-height: 220px;
+  resize: vertical;
+  caret-color: #ff674d;
+}
+.course #program:focus {
+  outline: 2px solid var(--focus);
+}
+.course .countLine {
+  flex-wrap: nowrap;
+  gap: 24px;
+  min-height: 40px;
+}
+.countLine b {
+  white-space: nowrap;
+}
+.countLine .meter,
+.countLine progress {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  height: 5px;
+  width: 100%;
+}
+.answerCard,
+.savedNotes {
+  border-top: 2px solid;
+  padding: 16px 0;
+  margin: 0;
+}
+.answerCard summary,
+.savedNotes summary {
+  cursor: pointer;
+  font-size: 20px;
+  letter-spacing: -0.03em;
+  font-weight: 650;
+}
+.answerCard.bad summary {
+  color: var(--focus);
+}
+.answerCard h3,
+.savedNotes h3 {
+  font-size: 22px;
+  margin: 18px 0 6px;
+}
+.review {
+  border-left: 3px solid var(--focus);
+  padding-left: 16px;
+}
+.sheet .codeToggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 18px;
+}
+.sheet .codeToggle input {
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--focus);
+}
+.codeToggle small {
+  display: block;
+  font-size: 13px;
+  font-weight: 450;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.exercise .option {
+  white-space: pre-wrap;
+}
+@media (max-width: 940px) {
+  .course .workshop {
+    display: flex;
+    flex-direction: column;
+    margin-top: 16px;
+    gap: 24px;
+  }
+  .course .mentor {
+    width: 100%;
+    position: static;
+    border-left: none;
+    padding-left: 0;
+  }
+  .course .chapter > div {
+    gap: 4px 10px;
+  }
+  .course .chapter small {
+    max-width: 100%;
+    font-size: 14px;
+  }
+  .course .banner .tag {
+    font-size: 12px;
+  }
+  .course .chapter h1 {
+    font-size: 27px;
+  }
+  .course .chapter strong {
+    font-size: 14px;
+  }
+  .course .chapter small {
+    order: 2;
+    width: 100%;
+  }
+  .partTabs select {
+    max-width: 100%;
+  }
+  .course pre,
+  .course #program {
+    font-size: 14px;
+    padding: 15px;
+  }
+  .course .studyNav .action,
+  .course .studyNav .soft {
+    flex-grow: 1;
+    justify-content: center;
+  }
+}
+dialog.reviewNotes {
+  width: min(92vw, 740px);
+}
+.reviewNotes h4 {
+  margin: 22px 0 8px;
+  border-top: 1px solid var(--rule);
+  padding-top: 15px;
+}
+.reviewNotes .original img.expanded {
+  max-height: none;
+}
+.countLine button.linkBtn {
+  white-space: nowrap;
+  font-size: 14px;
+  min-height: 30px;
+}
